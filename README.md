@@ -104,3 +104,7 @@ resulting application with `adb install <APK_LOCATION>`.
   tester in the project on your Developer Console setup (check the list in the 
   "Testing" section), otherwise the server will act as though your project did 
   not exist and return errors.
+
+### Cambio de prueba
+   * Cambio de prueba para un fork
+
